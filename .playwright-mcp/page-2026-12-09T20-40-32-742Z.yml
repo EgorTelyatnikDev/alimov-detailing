@@ -1,0 +1,168 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "ALIMOV DETAILING" [ref=e4] [cursor=pointer]:
+        - /url: "#hero"
+      - button "Меню" [active] [ref=e231] [cursor=pointer]
+    - generic [ref=e234]:
+      - link "Преимущества" [ref=e235] [cursor=pointer]:
+        - /url: "#advantages"
+      - link "Услуги и цены" [ref=e236] [cursor=pointer]:
+        - /url: "#services"
+      - link "Работы" [ref=e237] [cursor=pointer]:
+        - /url: "#gallery"
+      - link "Отзывы" [ref=e238] [cursor=pointer]:
+        - /url: "#reviews"
+      - link "FAQ" [ref=e239] [cursor=pointer]:
+        - /url: "#faq"
+      - link "Контакты" [ref=e240] [cursor=pointer]:
+        - /url: "#contacts"
+      - link "+7 967 189 89 66" [ref=e241] [cursor=pointer]:
+        - /url: tel:+79671898966
+  - generic [ref=e15]:
+    - img "Автомобиль с антигравийной бронеплёнкой в цехе Alimov Detailing" [ref=e17]
+    - generic [ref=e20]:
+      - paragraph [ref=e21]: МОСКВА · ПРЕМИАЛЬНЫЙ ДИТЕЙЛИНГ
+      - heading "Премиальный детейлинг и бронезащита автомобилей в Москве" [level=1] [ref=e22]
+      - paragraph [ref=e23]: Мастера с опытом в США, Китае и Европе. Используем немецкие материалы премиум-класса. Полный фото- и видеоотчёт для каждого клиента.
+      - generic [ref=e24]:
+        - link "Рассчитать стоимость в WhatsApp" [ref=e25] [cursor=pointer]:
+          - /url: https://wa.me/79671898966?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Alimov%20Detailing.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C.%20%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%3A%20(%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%2F%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C)
+        - link "Услуги и цены" [ref=e29] [cursor=pointer]:
+          - /url: "#services"
+  - generic [ref=e30]:
+    - heading "Почему выбирают нас" [level=2] [ref=e31]
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - heading "Мастера международного уровня" [level=3] [ref=e38]
+        - paragraph [ref=e39]: Более 5 лет опыта работы в США, Турции, Китае и СНГ.
+      - generic [ref=e40]:
+        - heading "Немецкие материалы" [level=3] [ref=e44]
+        - paragraph [ref=e45]: Работаем только с проверенной европейской химией и полиуретановой бронеплёнкой.
+      - generic [ref=e46]:
+        - heading "Полная прозрачность" [level=3] [ref=e51]
+        - paragraph [ref=e52]: Присылаем подробный фото- и видеоотчёт на каждом этапе работ.
+      - generic [ref=e53]:
+        - heading "Выездной детейлинг" [level=3] [ref=e57]
+        - paragraph [ref=e58]: Выполняем оклейку, полировку и химчистку на вашей локации.
+  - generic [ref=e60]:
+    - heading "Услуги и цены" [level=2] [ref=e61]
+    - paragraph [ref=e62]: Точную стоимость назовёт мастер после осмотра автомобиля
+    - generic [ref=e63]:
+      - link "Оклейка кузова антигравийной бронеплёнкой от 100 000 ₽" [ref=e64] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: Оклейка кузова антигравийной бронеплёнкой
+        - generic [ref=e66]: от 100 000 ₽
+      - link "Русификация авто (LiXiang, Zeekr, Voyah и др.) от 50 000 ₽" [ref=e67] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e68]: Русификация авто (LiXiang, Zeekr, Voyah и др.)
+        - generic [ref=e69]: от 50 000 ₽
+      - link "Комплексная шумо- и виброизоляция салона от 30 000 ₽" [ref=e70] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e71]: Комплексная шумо- и виброизоляция салона
+        - generic [ref=e72]: от 30 000 ₽
+      - link "Антикоррозийная обработка днища от 30 000 ₽" [ref=e73] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e74]: Антикоррозийная обработка днища
+        - generic [ref=e75]: от 30 000 ₽
+      - link "Нанесение керамического покрытия от 10 000 ₽" [ref=e76] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e77]: Нанесение керамического покрытия
+        - generic [ref=e78]: от 10 000 ₽
+      - link "Детейлинг-мойка двигателя с консервацией от 5 000 ₽" [ref=e79] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e80]: Детейлинг-мойка двигателя с консервацией
+        - generic [ref=e81]: от 5 000 ₽
+      - link "Установка защиты днища (картера) от 5 000 ₽" [ref=e82] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e83]: Установка защиты днища (картера)
+        - generic [ref=e84]: от 5 000 ₽
+      - link "Выездной детейлинг (полировка, тонировка, химчистка) от 5 000 ₽" [ref=e85] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e86]: Выездной детейлинг (полировка, тонировка, химчистка)
+        - generic [ref=e87]: от 5 000 ₽
+      - link "Антихром элементов кузова плёнкой от 3 000 ₽" [ref=e88] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e89]: Антихром элементов кузова плёнкой
+        - generic [ref=e90]: от 3 000 ₽
+      - link "Профессиональная тонировка стёкол от 2 000 ₽" [ref=e91] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e92]: Профессиональная тонировка стёкол
+        - generic [ref=e93]: от 2 000 ₽
+      - link "Перешив руля от 2 000 ₽" [ref=e94] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e95]: Перешив руля
+        - generic [ref=e96]: от 2 000 ₽
+    - paragraph [ref=e97]: Кликните по услуге, чтобы задать вопрос о ней в WhatsApp.
+  - generic [ref=e98]:
+    - heading "Наши работы" [level=2] [ref=e99]
+    - paragraph [ref=e100]: По каждому заказу присылаем фото- и видеоотчёт
+    - generic [ref=e101]:
+      - figure "Оклейка кузова бронеплёнкой" [ref=e102]:
+        - img "Оклейка антигравийной бронеплёнкой" [ref=e103]
+      - figure "Полировка кузова премиальной химией" [ref=e105]:
+        - img "Полировка кузова" [ref=e106]
+  - generic [ref=e109]:
+    - heading "Отзывы клиентов" [level=2] [ref=e110]
+    - generic [ref=e111]:
+      - blockquote [ref=e112]:
+        - generic "Оценка 5 из 5" [ref=e113]
+        - paragraph [ref=e124]: «Бывал у них на оклейке фар, сделали отлично 👍 советую!»
+        - generic [ref=e125]: Айбек
+      - blockquote [ref=e126]:
+        - generic "Оценка 5 из 5" [ref=e127]
+        - paragraph [ref=e138]: «Сделали полировку с химчисткой за два дня, всё сделано супер! Очень нравится соотношение цена/качество.»
+        - generic [ref=e139]: Татьяна
+      - blockquote [ref=e140]:
+        - generic "Оценка 5 из 5" [ref=e141]
+        - paragraph [ref=e152]: «Сделали антикор. Видно, что ребята не первый день работают, всё очень профессионально. Советую.»
+        - generic [ref=e153]: Сапунов
+  - generic [ref=e154]:
+    - heading "Частые вопросы" [level=2] [ref=e155]
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - button "Сколько стоит оклейка бронеплёнкой?" [ref=e158] [cursor=pointer]
+        - generic [ref=e162]: Оклейка кузова антигравийной бронеплёнкой — от 100 000 ₽. Точную сумму мастер называет после осмотра автомобиля, так как она зависит от марки, модели и состояния кузова.
+      - button "Выезжаете на место клиента?" [ref=e164] [cursor=pointer]
+      - button "Что такое русификация авто и для кого она нужна?" [ref=e169] [cursor=pointer]
+      - button "Присылаете отчёт о выполненных работах?" [ref=e174] [cursor=pointer]
+      - button "Какого уровня мастера работают?" [ref=e179] [cursor=pointer]
+  - generic [ref=e184]:
+    - generic [ref=e185]:
+      - heading "Контакты" [level=2] [ref=e186]
+      - list [ref=e187]:
+        - listitem [ref=e188]:
+          - generic [ref=e192]: Москва, Дмитровское шоссе, 102, корп. 2, стр. 4
+        - listitem [ref=e193]:
+          - link "+7 967 189 89 66" [ref=e196] [cursor=pointer]:
+            - /url: tel:+79671898966
+        - listitem [ref=e197]:
+          - 'link "Telegram: @Alimov_Detailing" [ref=e200] [cursor=pointer]':
+            - /url: https://t.me/Alimov_Detailing
+        - listitem [ref=e201]:
+          - generic [ref=e205]: Ежедневно с 10:00 до 20:00
+    - generic [ref=e206]:
+      - heading "Оставить заявку" [level=3] [ref=e207]
+      - paragraph [ref=e208]: Опишите задачу — менеджер напишет в WhatsApp
+      - generic [ref=e209]:
+        - textbox "Ваше имя" [ref=e210]
+        - textbox "+7 9__ ___ __ __" [ref=e211]
+        - textbox "Автомобиль и интересующая услуга" [ref=e212]
+        - generic [ref=e213] [cursor=pointer]:
+          - checkbox "Нажимая кнопку, вы соглашаетесь с Политикой конфиденциальности и обработкой персональных данных" [ref=e214]
+          - text: Нажимая кнопку, вы соглашаетесь с
+          - button "Политикой конфиденциальности" [ref=e215]
+          - text: и обработкой персональных данных
+        - button "Отправить заявку в WhatsApp" [ref=e216] [cursor=pointer]
+  - contentinfo [ref=e217]:
+    - generic [ref=e218]:
+      - paragraph [ref=e219]: © 2026 Alimov Detailing. Москва, Дмитровское шоссе, 102к2с4.
+      - paragraph [ref=e220]: Вся представленная на сайте информация носит информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ.
+      - paragraph [ref=e221]:
+        - button "Политика конфиденциальности" [ref=e222] [cursor=pointer]
+        - button "Согласие на обработку персональных данных" [ref=e223] [cursor=pointer]
+  - generic [ref=e224]:
+    - link "Написать в WhatsApp" [ref=e225] [cursor=pointer]:
+      - /url: https://wa.me/79671898966?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Alimov%20Detailing.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C.%20%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%3A%20(%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%2F%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C)
+    - link "Написать в Telegram" [ref=e228] [cursor=pointer]:
+      - /url: https://t.me/Alimov_Detailing
